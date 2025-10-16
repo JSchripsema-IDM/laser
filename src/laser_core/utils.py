@@ -1,5 +1,5 @@
 """
-This module provides utility functions for the laser-measles project.
+This module provides utility functions.
 
 Functions:
     calc_distances(latitudes: np.ndarray, longitudes: np.ndarray, verbose: bool = False) -> np.ndarray:
@@ -35,17 +35,14 @@ def calc_distances(latitudes: np.ndarray, longitudes: np.ndarray, verbose: bool 
     Calculate the pairwise distances between points given their latitudes and longitudes.
 
     Parameters:
-
         latitudes (np.ndarray): A 1-dimensional array of latitudes.
         longitudes (np.ndarray): A 1-dimensional array of longitudes with the same shape as latitudes.
         verbose (bool, optional): If True, prints the upper left corner of the distance matrix. Default is False.
 
     Returns:
-
         np.ndarray: A 2-dimensional array where the element at [i, j] represents the distance between the i-th and j-th points.
 
     Raises:
-
         AssertionError: If latitudes is not 1-dimensional or if latitudes and longitudes do not have the same shape.
     """
 
@@ -67,14 +64,12 @@ def calc_capacity(population: np.uint32, nticks: np.uint32, cbr: np.float32, ver
     Calculate the population capacity after a given number of ticks based on a constant birth rate (CBR).
 
     Args:
-
         population (np.uint32): The initial population.
         nticks (np.uint32): The number of ticks (time steps) to simulate.
         cbr (np.float32): The constant birth rate per 1000 people per year.
         verbose (bool, optional): If True, prints detailed population growth information. Defaults to False.
 
     Returns:
-
         np.uint32: The estimated population capacity after the given number of ticks.
     """
 
